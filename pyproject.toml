@@ -1,0 +1,32 @@
+[project]
+name = "template-python"
+version = "0.1.0"
+description = "Python template using uv"
+requires-python = ">=3.10"
+dependencies = [
+  "pydantic",
+  "rich",
+  "typer"
+]
+
+[tool.uv]
+dev-dependencies = [
+  "ruff",
+  "pytest",
+  "pytest-cov",
+  "mypy",
+  "pre-commit",
+  "ipython"
+]
+
+[tool.ruff]
+line-length = 88
+
+[tool.pytest.ini_options]
+addopts = "-q"
+
+[tool.mypy]
+strict = true
+
+[project.scripts]
+app = "app.cli:app"
